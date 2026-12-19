@@ -631,8 +631,7 @@ Q(A,D)=a^\dagger A a+\tfrac12\left(a^\dagger D a^\dagger+a\bar D a\right),
 \tag{7.4}
 $$
 
-Here $D$ is the creation matrix, distinct from the pairing block $B$ of later Bogoliubov evolution. We have $Q|0\rangle=\frac12a^\dagger D a^\dagger|0\rangle$ and zero mean. Using the two-particle inner product $\langle0|a_i a_j a_k^\dagger a_l^\dagger|0\rangle=\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}$,
-
+Here $$D$$ is the creation matrix, distinct from the pairing block $$B$$ of later Bogoliubov evolution. We have $$Q\vert 0\rangle=\frac{1}{2}a^\dagger D a^\dagger\vert 0\rangle$$ and zero mean. Using the two-particle inner product $$\langle 0\vert a_i a_j a_k^\dagger a_l^\dagger\vert 0\rangle=\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk}$$,
 $$
 \boxed{\kappa_2(Q)=\langle Q^2\rangle_0=\tfrac12\operatorname{Tr}(D^*D).}
 \tag{7.5}
