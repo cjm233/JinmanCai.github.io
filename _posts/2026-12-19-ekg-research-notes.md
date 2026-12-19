@@ -672,7 +672,7 @@ $$
 \int\frac vr\psi_n\psi_m\mathrm{d} r .
 $$
 
-For fixed $|n-m|$ as $n,m\to\infty$, the weight tends to $2$: the difference-frequency Fourier coefficient of this multiplication matrix does not decay with the total frequency. Write $g=v/r$. Since $\psi_n\psi_m=L^{-1}[\cos((k_n-k_m)x)-\cos((k_n+k_m)x)]$, Parseval's identity and smoothness give
+For fixed $$\lvert n-m\rvert$$ as $$n,m\to\infty$$, the weight tends to $$2$$: the difference-frequency Fourier coefficient of this multiplication matrix does not decay with the total frequency. Write $$g=v/r$$. Since $$\psi_n\psi_m=L^{-1}[\cos((k_n-k_m)x)-\cos((k_n+k_m)x)]$$, Parseval's identity and smoothness give
 
 $$
 \frac1M\sum_{n,m\le M}\left|\int g\psi_n\psi_m\mathrm{d} r\right|^2\longrightarrow\frac1L\int g^2\mathrm{d} r .
