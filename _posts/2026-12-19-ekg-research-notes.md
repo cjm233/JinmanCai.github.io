@@ -889,7 +889,45 @@ Thus $$\sum_n \lvert v_n\rvert^2/E_n$$ diverges at least logarithmically. The th
 
 ### 9.1 Consistent expansion in the quantum order
 
-In a canonical Galerkin space, let $z$ be the classical trajectory and expand $\widehat z=z+\sqrt\hbar\,\widehat\xi+\hbar u+\cdots$, with $\langle\widehat\xi\rangle=0$, $[\widehat\xi_i,\widehat\xi_j]=i\mathbb J_{ij}$ and $\mathbb J=\begin{pmatrix}0&I\\-I&0\end{pmatrix}$. Define the real symmetric covariance $\Gamma_{ij}=\langle\{\widehat\xi_i,\widehat\xi_j\}\rangle/2$.
+In a canonical Galerkin space, let $$z$$ be the classical trajectory and expand
+
+$$
+\widehat{z}
+=
+z+\sqrt{\hbar}\,\widehat{\xi}
++\hbar u+\cdots,
+$$
+
+with $$\langle\widehat{\xi}\rangle=0$$ and
+
+$$
+[\widehat{\xi}_i,\widehat{\xi}_j]
+=i\mathbb{J}_{ij},
+$$
+
+where the canonical symplectic matrix is
+
+$$
+\mathbb{J}
+=
+\begin{pmatrix}
+0 & I \\
+-I & 0
+\end{pmatrix}.
+$$
+
+Define the real symmetric covariance
+
+$$
+\Gamma_{ij}
+=
+\frac{1}{2}
+\left\langle
+\left\{
+\widehat{\xi}_i,\widehat{\xi}_j
+\right\}
+\right\rangle.
+$$
 
 The quantum-order coefficients (without multiplying by $\hbar$ again) obey
 
