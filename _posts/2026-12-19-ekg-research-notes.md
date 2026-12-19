@@ -762,49 +762,115 @@ The actual first-order physical mass correction is multiplied by $G$, and the co
 
 ### 8.2 Positivity obstruction from high-frequency four-particle transitions
 
-**Theorem 8.1 (Weak-coupling positivity restriction in a common representation).** Suppose a continuum Hamiltonian family $H_G\ge0$ shares a representation containing the free vacuum $|0\rangle$ and normalized orthogonal four-particle states $|4_n\rangle$. Assume, for each fixed $n,m$,
+**Theorem 8.1 (Weak-coupling positivity restriction in a common representation).** Suppose a continuum Hamiltonian family $$H_G\geq 0$$ shares a representation containing the free vacuum $$\vert 0\rangle$$ and normalized orthogonal four-particle states $$\vert 4_n\rangle$$. Assume, for each fixed $$n,m$$,
 
 $$
 \begin{aligned}
-\langle4_n|H_G|0\rangle&=Gv_n+o(G),&
-\langle4_n|H_G|4_m\rangle&\to E_n\delta_{nm},\\
-E_n&>0,&\sum_{n=1}^\infty\frac{|v_n|^2}{E_n}&=\infty .
+\langle 4_n\vert H_G\vert 0\rangle
+&=Gv_n+o(G),\\
+\langle 4_n\vert H_G\vert 4_m\rangle
+&\to E_n\delta_{nm}.
 \end{aligned}
-\tag{8.7–8.8}
+\tag{8.7}
 $$
 
-Then $\liminf_{G\to0^+}\langle0|H_G|0\rangle/G^2=+\infty$.
-
-**Proof.** Fix any finite $N$ and use the trial state $|\Psi_{G,N}\rangle=|0\rangle-G\sum_{n=1}^N(v_n/E_n)|4_n\rangle$. Positivity implies
-
 $$
-0\le\langle\Psi_{G,N}|H_G|\Psi_{G,N}\rangle
-=\langle0|H_G|0\rangle-G^2\sum_{n=1}^N\frac{|v_n|^2}{E_n}+o(G^2).
-$$
-
-Taking $G\to0^+$ first at fixed $N$, followed by $N\to\infty$, proves the result. This avoids interchanging the ultraviolet and weak-coupling limits without justification. $\square$
-
-In the massless spherical Dirichlet reference model, take $|4_n\rangle=(a_n^\dagger)^4|0\rangle/\sqrt{4!}$ and $E_n=4\hbar k_n$. From (8.3) and the weak-gravity expansion of the boundary Hamiltonian, the relevant quartic vacuum-to-four-particle vertex includes
-
-$$
-V_4=-\int_{r_a}^b\frac{:X(r)^2:}{r^2}\mathrm{d} r-\frac1{2b}:H_0^2:
+E_n>0,\qquad
+\sum_{n=1}^{\infty}
+\frac{\lvert v_n\rvert^2}{E_n}
+=\infty.
+\tag{8.8}
 $$
 
-Here only the relevant quartic terms are displayed, and $H_0$ is the free matter energy. The normal-ordered part of $H_0^2$ does not create four particles. Let $B_{nn}(r)$ denote the pairing matrix element in $X(r)$, with coefficient $B_{nn}/2$ for $(a_n^\dagger)^2$. The original calculation gives
+Then $$\liminf_{G\to 0^+}
+\langle 0\vert H_G\vert 0\rangle/G^2
+=+\infty$$.
+
+**Proof.** Fix any finite $$N$$ and use the trial state
 
 $$
-B_{nn}(r)=\frac{\hbar}{2L}\sin(2k_n x)-\frac{\hbar}{Lrk_n}\sin^2(k_n x).
+\vert\Psi_{G,N}\rangle
+=
+\vert 0\rangle
+-G\sum_{n=1}^{N}
+\frac{v_n}{E_n}\vert 4_n\rangle.
+$$
+
+Positivity implies
+
+$$
+\begin{aligned}
+0
+&\leq
+\langle\Psi_{G,N}\vert H_G\vert\Psi_{G,N}\rangle\\
+&=
+\langle 0\vert H_G\vert 0\rangle
+-G^2\sum_{n=1}^{N}
+\frac{\lvert v_n\rvert^2}{E_n}
++o(G^2).
+\end{aligned}
+$$
+
+Taking $$G\to 0^+$$ first at fixed $$N$$, followed by $$N\to\infty$$, proves the result. This avoids interchanging the ultraviolet and weak-coupling limits without justification. $$\square$$
+
+In the massless spherical Dirichlet reference model, take
+
+$$
+\vert 4_n\rangle
+=
+\frac{(a_n^\dagger)^4}{\sqrt{4!}}
+\vert 0\rangle,
+\qquad
+E_n=4\hbar k_n.
+$$
+
+From (8.3) and the weak-gravity expansion of the boundary Hamiltonian, the relevant quartic vacuum-to-four-particle vertex includes
+
+$$
+V_4=
+-\int_{r_a}^{b}
+\frac{:X(r)^2:}{r^2}\,\mathrm{d}r
+-\frac{1}{2b}:H_0^2:.
+$$
+
+Here only the relevant quartic terms are displayed, and $$H_0$$ is the free matter energy. The normal-ordered part of $$H_0^2$$ does not create four particles. Let $$B_{nn}(r)$$ denote the pairing matrix element in $$X(r)$$, with coefficient $$B_{nn}/2$$ for $$(a_n^\dagger)^2$$. The original calculation gives
+
+$$
+B_{nn}(r)
+=
+\frac{\hbar}{2L}\sin(2k_n x)
+-
+\frac{\hbar}{Lrk_n}\sin^2(k_n x).
 \tag{8.9}
 $$
 
-Using $\langle4_n|(a_n^\dagger)^4|0\rangle=\sqrt{24}$,
+Using
 
 $$
-v_n=-\frac{\sqrt6}{2}\int_{r_a}^b \frac{B_{nn}(r)^2}{r^2}\mathrm{d} r
-\longrightarrow -\frac{\sqrt6\hbar^2}{16 L^2}\left(\frac1{r_a}-\frac1b\right)\ne0 .
+\langle 4_n\vert(a_n^\dagger)^4\vert 0\rangle
+=
+\sqrt{24},
 $$
 
-Thus $\sum |v_n|^2/E_n$ diverges at least logarithmically. The theorem applies to this transition-matching requirement: positivity, the free correspondence and a finite second-order vacuum-energy Taylor coefficient cannot all hold. It does not exclude a theory bounded below after an energy-reference redefinition, nonanalytic coupling dependence, a reconstructed interacting vacuum or a different representation.
+we obtain
+
+$$
+\begin{aligned}
+v_n
+&=
+-\frac{\sqrt{6}}{2}
+\int_{r_a}^{b}
+\frac{B_{nn}(r)^2}{r^2}\,\mathrm{d}r\\
+&\longrightarrow
+-\frac{\sqrt{6}\hbar^2}{16L^2}
+\left(
+\frac{1}{r_a}-\frac{1}{b}
+\right)
+\neq 0.
+\end{aligned}
+$$
+
+Thus $$\sum_n \lvert v_n\rvert^2/E_n$$ diverges at least logarithmically. The theorem applies to this transition-matching requirement: positivity, the free correspondence and a finite second-order vacuum-energy Taylor coefficient cannot all hold. It does not exclude a theory bounded below after an energy-reference redefinition, nonanalytic coupling dependence, a reconstructed interacting vacuum or a different representation.
 
 *Record references: R2 pp. 1955–1957, 2081–2083.*
 
