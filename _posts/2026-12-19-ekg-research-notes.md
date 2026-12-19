@@ -1077,7 +1077,7 @@ In the frozen-coefficient high-frequency interior symbol, the second derivative 
 
 ### 10.2 Common source-dependent spectral logarithmic divergence
 
-The free high-frequency configuration and momentum covariances are proportional to $1/(2|\xi|)$ and $|\xi|/2$ respectively. Equivalently, in frozen local propagation,
+The free high-frequency configuration and momentum covariances are proportional to $$\frac{1}{2\lvert\xi\rvert}$$ and $$\frac{\lvert\xi\rvert}{2}$$ respectively. Equivalently, in frozen local propagation,
 
 $$
 \int_{-\infty}^{\infty}\frac{\mathrm{d}\omega}{2\pi}\frac{h_J}{\omega^2+h_J^2\xi^2}=\frac1{2|\xi|}\quad(h_J>0).
@@ -1217,42 +1217,152 @@ $$
 
 The actual energy is obtained by multiplying by $\hbar$. This canonical determinant does not include the as-yet unmatched ghost and boundary measure factors of the original unreduced theory.
 
-### 11.2 Born subtraction and a common $\det_2$ estimate
+### 11.2 Born subtraction and a common det₂ estimate
 
-Let $\Gamma_0^*$ be the Gaussian ground-state covariance of $K_0$. Then
-
-$$
-e'_{\rm vac}(0)=\tfrac12\operatorname{Tr}(\Gamma_0^* K_g),\qquad
-e_{\rm pol}(\gamma)=e_{\rm vac}(\gamma)-e_{\rm vac}(0)-\gamma e'_{\rm vac}(0).
-$$
-
-Define $X_g=K_0^{-1/2}K_gK_0^{-1/2}$ and $R_\omega=(I-\omega K_0^{-1/2}\mathbb J K_0^{-1/2})^{-1}$. The Born-subtracted energy is
+Let $$\Gamma_0^*$$ be the Gaussian ground-state covariance of $$K_0$$. Then
 
 $$
-e_{\rm pol}(\gamma)=\frac12\int\frac{\mathrm{d}\omega}{2\pi}\log\det_2(I+\gamma R_\omega X_g),
+\begin{aligned}
+e'_{\mathrm{vac}}(0)
+&=
+\frac{1}{2}
+\operatorname{Tr}(\Gamma_0^* K_g),\\
+e_{\mathrm{pol}}(\gamma)
+&=
+e_{\mathrm{vac}}(\gamma)
+-e_{\mathrm{vac}}(0)
+-\gamma e'_{\mathrm{vac}}(0).
+\end{aligned}
+$$
+
+Define
+
+$$
+X_g=K_0^{-1/2}K_gK_0^{-1/2}
+$$
+
+and
+
+$$
+R_\omega
+=
+\left(
+I-\omega K_0^{-1/2}
+\mathbb{J}K_0^{-1/2}
+\right)^{-1}.
+$$
+
+The Born-subtracted energy is
+
+$$
+e_{\mathrm{pol}}(\gamma)
+=
+\frac{1}{2}
+\int
+\frac{\mathrm{d}\omega}{2\pi}
+\log\det_2
+\left(
+I+\gamma R_\omega X_g
+\right).
 \tag{11.3}
 $$
 
-where $\det_2(I+A)=\det[(I+A)e^{-A}]$. If $K_g\preceq0$ and $K_0+K_g\ge\delta K_0$ for $\delta>0$, then $\left\lVert X_g\right\rVert\le1-\delta$ and $\left\lVert R_\omega\right\rVert\le1$ because it is a resolvent of a real antisymmetric operator. Expanding the logarithm and using $|\operatorname{Tr} A^n|\le\left\lVert A^{n-2}\right\rVert\left\lVert A\right\rVert_2^2$ gives
+Here the regularized determinant is defined by
 
 $$
-|\log\det_2(I+\gamma R_\omega X_g)|\le C_\delta\gamma^2\left\lVert R_\omega X_g\right\rVert_2^2 .
+\det_2(I+A)
+=
+\det\left[(I+A)e^{-A}\right].
+$$
+
+If $$K_g\preceq 0$$ and
+
+$$
+K_0+K_g\geq\delta K_0
+$$
+
+for $$\delta>0$$, then
+
+$$
+\lVert X_g\rVert\leq 1-\delta,
+\qquad
+\lVert R_\omega\rVert\leq 1,
+$$
+
+because it is a resolvent of a real antisymmetric operator.
+
+Expanding the logarithm and using
+
+$$
+\left\lvert
+\operatorname{Tr}(A^n)
+\right\rvert
+\leq
+\left\lVert A^{n-2}\right\rVert
+\left\lVert A\right\rVert_2^2
+$$
+
+gives
+
+$$
+\left\lvert
+\log\det_2(I+\gamma R_\omega X_g)
+\right\rvert
+\leq
+C_\delta\gamma^2
+\left\lVert R_\omega X_g\right\rVert_2^2.
 \tag{11.4}
 $$
 
-Let $\mathcal A=iK_0^{1/2}\mathbb J K_0^{1/2}$. The inverse is $iK_0^{-1/2}\mathbb J K_0^{-1/2}$ with the above canonical convention; spectral integration gives
+Let
 
 $$
-\int\frac{\mathrm{d}\omega}{2\pi}\left\lVert R_\omega X_g\right\rVert_2^2
-=\tfrac12\operatorname{Tr}(|\mathcal A| X_g X_g^*).
+\mathcal{A}
+=
+iK_0^{1/2}\mathbb{J}K_0^{1/2}.
+$$
+
+The inverse is
+
+$$
+\mathcal{A}^{-1}
+=
+iK_0^{-1/2}\mathbb{J}K_0^{-1/2}
+$$
+
+with the above canonical convention. Spectral integration gives
+
+$$
+\begin{aligned}
+\int
+\frac{\mathrm{d}\omega}{2\pi}
+\left\lVert R_\omega X_g\right\rVert_2^2
+&=
+\frac{1}{2}
+\operatorname{Tr}
+\left(
+\lvert\mathcal{A}\rvert X_gX_g^*
+\right).
+\end{aligned}
 \tag{11.5}
 $$
 
-If, in addition, the form bound $|\mathcal A|\le C K_0$ holds (to be controlled by the local energy and symplectic principal part in this model), then
+If, in addition, the form bound
 
 $$
-\int\frac{\mathrm{d}\omega}{2\pi}\left\lVert R_\omega X_g\right\rVert_2^2
-\le C'\left\lVert K_g K_0^{-1/2}\right\rVert_2^2 .
+\lvert\mathcal{A}\rvert
+\leq C K_0
+$$
+
+holds (to be controlled by the local energy and symplectic principal part in this model), then
+
+$$
+\int
+\frac{\mathrm{d}\omega}{2\pi}
+\left\lVert R_\omega X_g\right\rVert_2^2
+\leq
+C'
+\left\lVert K_gK_0^{-1/2}\right\rVert_2^2.
 $$
 
 Thus uniform stability, the form bound and the weighted Hilbert–Schmidt condition give a cutoff-independent absolute bound on (11.3). The continuum limit further requires the corresponding weighted Galerkin convergence. Uniform boundedness is not itself convergence.
@@ -1261,61 +1371,246 @@ Thus uniform stability, the form bound and the weighted Hilbert–Schmidt condit
 
 ### 11.3 The negative sign of static polarization
 
-**Proposition 11.1.** For a stable affine Hamiltonian family $\widehat H_\gamma=\widehat H_0+\gamma\widehat V_g$ on a common domain, if its ground-state energy $e(\gamma)$ is differentiable at zero, then
+**Proposition 11.1.** For a stable affine Hamiltonian family
 
 $$
-e(\gamma)-e(0)-\gamma e'(0)\le0 .
+\widehat{H}_\gamma
+=
+\widehat{H}_0+\gamma\widehat{V}_g
 $$
 
-**Proof.** The ground-state energy $e(\gamma)=\inf_{\left\lVert \psi\right\rVert=1}\langle\psi|\widehat H_\gamma|\psi\rangle$ is the infimum of affine functions of $\gamma$, hence concave. A concave function lies below its tangent. For a finite-dimensional nondegenerate stable ground state, ordinary perturbation theory also gives
+on a common domain, if its ground-state energy $$e(\gamma)$$ is differentiable at zero, then
 
 $$
-e''(\gamma)=-2\sum_{n\ne0}\frac{|\langle n_\gamma|\widehat V_g|0_\gamma\rangle|^2}{e_{n,\gamma}-e_{0,\gamma}}\le0.
+e(\gamma)-e(0)-\gamma e'(0)\leq 0.
 $$
 
-This proves the claim. $\square$
+**Proof.** The ground-state energy
 
-The sign is specific to static Born-subtracted energy. It does not imply that all physical vacuum energy or arbitrary dynamical polarization is negative. Nor is this a two-loop correction: $O(G^2\hbar)$ remains one-loop order.
+$$
+e(\gamma)
+=
+\inf_{\lVert\psi\rVert=1}
+\langle\psi\vert
+\widehat{H}_\gamma
+\vert\psi\rangle
+$$
+
+is the infimum of affine functions of $$\gamma$$, hence concave. A concave function lies below its tangent.
+
+For a finite-dimensional Hamiltonian with a nondegenerate stable ground state, ordinary perturbation theory also gives
+
+$$
+e''(\gamma)
+=
+-2\sum_{n\neq 0}
+\frac{
+\left\lvert
+\langle n_\gamma\vert
+\widehat{V}_g
+\vert 0_\gamma\rangle
+\right\rvert^2
+}{
+e_{n,\gamma}-e_{0,\gamma}
+}
+\leq 0.
+$$
+
+This proves the claim. $$\square$$
+
+The sign is specific to static Born-subtracted energy. It does not imply that all physical vacuum energy or arbitrary dynamical polarization is negative. Nor is this a two-loop correction: $$O(G^2\hbar)$$ remains one-loop order.
 
 ### 11.4 Full static background variation
 
-Let $\Gamma_\gamma^*$ denote the ground-state covariance and $T^*=\partial_\gamma\Gamma_\gamma^*|_0$. By ground-state stationarity, varying $e_{\rm vac}(\gamma)$ requires only $\frac12\operatorname{Tr}(\Gamma_\gamma^*\delta K_\gamma)$. Symmetry of the second variation of ground-state energy gives $\operatorname{Tr}(\delta\Gamma_0^*K_g)=\operatorname{Tr}(T^*\delta K_0)$. Consequently,
+Let $$\Gamma_\gamma^*$$ denote the ground-state covariance and define
+
+$$
+T^*
+=
+\left.
+\partial_\gamma\Gamma_\gamma^*
+\right\rvert_{\gamma=0}.
+$$
+
+By ground-state stationarity, varying $$e_{\mathrm{vac}}(\gamma)$$ requires only
+
+$$
+\delta e_{\mathrm{vac}}(\gamma)
+=
+\frac{1}{2}
+\operatorname{Tr}
+\left(
+\Gamma_\gamma^*\delta K_\gamma
+\right).
+$$
+
+Symmetry of the second variation of ground-state energy gives
+
+$$
+\operatorname{Tr}
+\left(
+\delta\Gamma_0^*K_g
+\right)
+=
+\operatorname{Tr}
+\left(
+T^*\delta K_0
+\right).
+$$
+
+Consequently,
 
 $$
 \boxed{
-\delta e_{\rm pol}=\tfrac12\operatorname{Tr}\left[(\Gamma_1^*-\Gamma_0^*-T^*)\delta K_0+
-(\Gamma_1^*-\Gamma_0^*)\delta K_g\right].}
+\begin{aligned}
+\delta e_{\mathrm{pol}}
+&=
+\frac{1}{2}
+\operatorname{Tr}
+\Big[
+(\Gamma_1^*-\Gamma_0^*-T^*)\delta K_0\\
+&\qquad\qquad
++(\Gamma_1^*-\Gamma_0^*)\delta K_g
+\Big].
+\end{aligned}
+}
 \tag{11.6}
 $$
 
-This is stronger than differentiating with respect to $\gamma$ alone, since a physical background change affects both local and nonlocal Hessians. In infinite dimension, interchange of the mixed second variations needs separate proof.
+This is stronger than differentiating with respect to $$\gamma$$ alone, since a physical background change affects both local and nonlocal Hessians. In infinite dimension, interchange of the mixed second variations needs separate proof.
 
 *Record references: R2 pp. 2334–2340, 2382.*
 
 ### 11.5 Dynamical Born response and avoiding double counting
 
-Along a common classical trajectory, set $L_\gamma=\mathbb J K_\gamma$ and evolve $\dot\Gamma_\gamma=L_\gamma\Gamma_\gamma+\Gamma_\gamma L_\gamma^T$. Writing $T=\partial_\gamma\Gamma_\gamma|_0$ gives
+Along a common classical trajectory, set
 
 $$
-\boxed{\dot T=L_0 T+T L_0^T+L_g\Gamma_0+\Gamma_0 L_g^T.}
+L_\gamma
+=
+\mathbb{J}K_\gamma
+$$
+
+and evolve the covariance according to
+
+$$
+\dot{\Gamma}_\gamma
+=
+L_\gamma\Gamma_\gamma
++
+\Gamma_\gamma L_\gamma^T.
+$$
+
+Writing
+
+$$
+T
+=
+\left.
+\partial_\gamma\Gamma_\gamma
+\right\rvert_{\gamma=0}
+$$
+
+gives
+
+$$
+\boxed{
+\dot{T}
+=
+L_0T+TL_0^T
++
+L_g\Gamma_0
++
+\Gamma_0L_g^T.
+}
 \tag{11.7}
 $$
 
-The initial value $T(0)$ must be the derivative of the auxiliary initial covariance. If different $\gamma$ use different ground states as initial conditions, $T(0)$ cannot simply be set to zero. This is a linear causal response, not the instantaneous static response $T^*$.
+The initial value $$T(0)$$ must be the derivative of the auxiliary initial covariance. If different $$\gamma$$ use different ground states as initial conditions, $$T(0)$$ cannot simply be set to zero.
 
-Define $e_\gamma=\frac12\operatorname{Tr}(K_\gamma\Gamma_\gamma)$ and $P_\gamma=\frac12\operatorname{Tr}(\Gamma_\gamma DK_\gamma)$, with $e_{\rm pol}=e_1-e_0-\partial_\gamma e_\gamma|_0$ and the analogous definition of $P_{\rm pol}$. Then
+This is a linear causal response, not the instantaneous static response $$T^*$$.
 
-$$
-P_{\rm pol}[\zeta]=\tfrac12\operatorname{Tr}[(\Gamma_1-\Gamma_0-T)DK_0[\zeta]+(\Gamma_1-\Gamma_0)DK_g[\zeta]].
-$$
-
-Along the common source-free classical trajectory, $\dot e_{\rm pol}=P_{\rm pol}[\dot z]$. If $u_{\rm pol}$ is the mean-field correction driven by the same full classical linearization and force $P_{\rm pol}$, (9.12) implies
+Define
 
 $$
-\partial_t(e_{\rm pol}+\nabla H\cdot u_{\rm pol})=0 .
+e_\gamma
+=
+\frac{1}{2}
+\operatorname{Tr}
+\left(
+K_\gamma\Gamma_\gamma
+\right)
 $$
 
-A nonequilibrium $\Gamma_\gamma(t)$ is not generally a ground state, so static concavity does not apply. Where complete reference subtraction already contains the response $\Gamma_1-\Gamma_0$, polarization must not be added again as an independent force. The missing element is common covariant restoration of the finite reference terms.
+and
+
+$$
+P_\gamma
+=
+\frac{1}{2}
+\operatorname{Tr}
+\left(
+\Gamma_\gamma DK_\gamma
+\right).
+$$
+
+The Born-subtracted energy is
+
+$$
+e_{\mathrm{pol}}
+=
+e_1-e_0
+-
+\left.
+\partial_\gamma e_\gamma
+\right\rvert_{\gamma=0},
+$$
+
+with the analogous definition of $$P_{\mathrm{pol}}$$.
+
+Then
+
+$$
+\begin{aligned}
+P_{\mathrm{pol}}[\zeta]
+&=
+\frac{1}{2}
+\operatorname{Tr}
+\Big[
+(\Gamma_1-\Gamma_0-T)
+DK_0[\zeta]\\
+&\qquad\qquad
++
+(\Gamma_1-\Gamma_0)
+DK_g[\zeta]
+\Big].
+\end{aligned}
+$$
+
+Along the common source-free classical trajectory,
+
+$$
+\dot{e}_{\mathrm{pol}}
+=
+P_{\mathrm{pol}}[\dot{z}].
+$$
+
+If $$u_{\mathrm{pol}}$$ is the mean-field correction driven by the same full classical linearization and force $$P_{\mathrm{pol}}$$, equation (9.12) implies
+
+$$
+\partial_t
+\left(
+e_{\mathrm{pol}}
++
+\nabla H\cdot u_{\mathrm{pol}}
+\right)
+=
+0.
+$$
+
+A nonequilibrium covariance $$\Gamma_\gamma(t)$$ is not generally a ground state, so static concavity does not apply.
+
+Where complete reference subtraction already contains the response $$\Gamma_1-\Gamma_0$$, polarization must not be added again as an independent force. The missing element is common covariant restoration of the finite reference terms.
 
 *Record references: R2 pp. 2360–2385.*
 
@@ -1567,23 +1862,88 @@ $$
 \tag{13.5}
 $$
 
-**Proposition 13.1 (Logarithmic shell coefficient).** Let $d_0=q_x(0)$ and $d_1=q_x(X_*)$ be real. The boundary principal part satisfies
+**Proposition 13.1 (Logarithmic shell coefficient).** Let $$d_0=q_x(0)$$ and $$d_1=q_x(X_*)$$ be real. The boundary principal part satisfies
 
 $$
-\boxed{\left\lVert \delta B_{\partial,M}\right\rVert_2^2
-=\frac{d_0^2+d_1^2}{6\pi^2}\log M+O(1).}
+\boxed{
+\left\lVert
+\delta B_{\partial,M}
+\right\rVert_2^2
+=
+\frac{d_0^2+d_1^2}{6\pi^2}
+\log M+O(1).
+}
 \tag{13.6}
 $$
 
-**Proof.** Substituting $k_n=n\pi/X_*$ gives $|(\delta B_\partial)_{nm}|^2=\pi^{-2}nm(n+m)^{-4}[(-1)^{n+m}d_1-d_0]^2$. For the shell $l=n+m\le M+1$,
+**Proof.** Substituting
 
 $$
-\sum_{n=1}^{l-1}\frac{n(l-n)}{l^4}=\frac{l^3-l}{6l^4}=\frac1{6l}-\frac1{6l^3}.
+k_n=\frac{n\pi}{X_*}
 $$
 
-The constant square terms give a harmonic series, while the cross term contains $(-1)^l/l$ and has bounded partial sums. The remaining shells $M+1<l\le2M$ in the rectangular truncation contribute a uniformly bounded amount. This gives (13.6). Extending the $O(1)$ remainder to the full matrix requires sufficient additional frequency decay of the remaining variation terms. $\square$
+gives
 
-Good control of $B,\dot B$ along fixed-mass trajectories therefore cannot be transferred mechanically to $\delta B$ in every background direction. C131 reports a fit of the boundary principal part at 2,048 modes: with $d_0=0$, $d_1\simeq0.0506416$, the analytic logarithmic coefficient is $4.33076\times10^{-5}$ and the measured coefficient is $4.33181\times10^{-5}$. These values come from the dialogue report and have not been recomputed here.
+$$
+\left\lvert
+(\delta B_\partial)_{nm}
+\right\rvert^2
+=
+\frac{nm}{\pi^2(n+m)^4}
+\left[
+(-1)^{n+m}d_1-d_0
+\right]^2.
+$$
+
+For the shell $$l=n+m\leq M+1$$,
+
+$$
+\begin{aligned}
+\sum_{n=1}^{l-1}
+\frac{n(l-n)}{l^4}
+&=
+\frac{l^3-l}{6l^4}\\
+&=
+\frac{1}{6l}
+-\frac{1}{6l^3}.
+\end{aligned}
+$$
+
+The constant square terms give a harmonic series, while the cross term contains $$(-1)^l/l$$ and has bounded partial sums.
+
+The remaining shells
+
+$$
+M+1<l\leq 2M
+$$
+
+in the rectangular truncation contribute a uniformly bounded amount. This gives equation (13.6).
+
+Extending the $$O(1)$$ remainder to the full matrix requires sufficient additional frequency decay of the remaining variation terms. $$\square$$
+
+Good control of $$B,\dot{B}$$ along fixed-mass trajectories therefore cannot be transferred mechanically to $$\delta B$$ in every background direction.
+
+C131 reports a fit of the boundary principal part at 2,048 modes, with
+
+$$
+d_0=0,
+\qquad
+d_1\simeq 0.0506416.
+$$
+
+The analytic logarithmic coefficient is
+
+$$
+4.33076\times 10^{-5},
+$$
+
+and the measured coefficient is
+
+$$
+4.33181\times 10^{-5}.
+$$
+
+These values come from the dialogue report and have not been recomputed here.
 
 *Record reference: C131 (boundary variation).*
 
